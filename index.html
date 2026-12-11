@@ -1,31 +1,225 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-    <style>
-    body {
-      font-family: "微软雅黑", sans-serif;
-      max-width: 720px;
-      margin: 40px auto;
-      line-height: 1.8;
-      color: #333;
-    }
-    h1 { color: #0f6b63; }
-  </style>
 <head>
-  <meta charset="UTF-8">
-  <title>袁银 · 个人简历（学习中）</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>袁银 · 个人简历</title>
+  <style>
+    /* ========== 基础重置 ========== */
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #1a1a1a;      /* 深色背景 */
+      color: #e6e6e6;           /* 浅色文字 */
+      font-family: -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; /* 系统默认字体 */
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    /* 居中布局，最大宽度 760px */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 20px 32px;
+    }
+
+    /* ========== 顶部 ========== */
+    h1 {
+      margin: 0 0 6px;
+      font-size: 40px;
+      color: #f2f2f2;
+    }
+    .identity {
+      margin: 0;
+      color: #9e9e9e;
+      font-size: 15px;
+    }
+    .intro {
+      margin: 10px 0 0;
+      color: #c9c9c9;
+    }
+
+    /* ========== 区块标题 ========== */
+    section { margin-top: 44px; }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 20px;
+      color: #f2f2f2;
+      border-left: 4px solid #0f6b63; /* 主色竖线装饰 */
+      padding-left: 12px;
+    }
+
+    /* ========== 联系方式 ========== */
+    .contact-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .contact-list li { margin-bottom: 4px; }
+    .contact-list .label {
+      display: inline-block;
+      width: 64px;
+      color: #9e9e9e;
+    }
+    a {
+      color: #2f9c8d;           /* 主色亮化变体，深色背景下更易读 */
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    /* ========== 表格通用样式 ========== */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+    th, td {
+      border: 1px solid #333;   /* 表格边框 */
+      padding: 10px 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #262626;      /* 表头底色 */
+      color: #f2f2f2;
+      font-weight: 600;
+    }
+
+    /* ========== 项目经历 ========== */
+    .project-title {
+      margin: 0 0 4px;
+      font-size: 17px;
+      color: #f2f2f2;
+    }
+    .project-list {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: #c9c9c9;
+    }
+
+    /* ========== 页脚 ========== */
+    footer {
+      margin-top: 56px;
+      padding-top: 16px;
+      border-top: 1px solid #333;
+      color: #8a8a8a;
+      font-size: 13px;
+    }
+    footer p { margin: 0; }
+
+    /* ========== 小屏适配 ========== */
+    @media (max-width: 560px) {
+      h1 { font-size: 30px; }
+      th, td { padding: 8px 10px; }
+    }
+  </style>
 </head>
 <body>
-  <h1>袁银</h1>
-  <p>2026 级 · 计算机科学与技术</p>
-  <h2>我在学什么</h2>
-    <h2>联系方式</h2>
-  <ul>
-    <li>邮箱：3507833618@qq.com</li>
-    <li>Gitee：https://gitee.com/ag080411</li>
-  </ul>
-  <ul>
-    <li>HTML / CSS</li>
-    <li>Git 版本管理</li>
-  </ul>
+  <main class="page">
+
+    <!-- 顶部：姓名 + 一句话介绍 -->
+    <header>
+      <h1>袁银</h1>
+      <p class="identity">四川传媒学院 · 2026 级 · 计算机科学与技术 · 本科</p>
+      <p class="intro">从零学 Web 开发，独立完成过个人网站并部署到云服务器。</p>
+    </header>
+
+    <!-- 联系方式：邮箱 + Gitee -->
+    <section id="contact">
+      <h2>联系方式</h2>
+      <ul class="contact-list">
+        <li><span class="label">邮箱</span><a href="mailto:3507833618@qq.com">3507833618@qq.com</a></li>
+        <li><span class="label">Gitee</span><a href="https://gitee.com/ag080411" target="_blank" rel="noopener">https://gitee.com/ag080411</a></li>
+      </ul>
+    </section>
+
+    <!-- 教育背景：两列表格 -->
+    <section id="education">
+      <h2>教育背景</h2>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 30%;">时间</th>
+            <th>学校与专业</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2026.09 – 2030.06</td>
+            <td>四川传媒学院 · 计算机科学与技术（本科在读）</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 技能：三列表格 -->
+    <section id="skills">
+      <h2>技能</h2>
+      <table>
+        <thead>
+          <tr>
+            <th style="width: 22%;">技能</th>
+            <th style="width: 18%;">熟练度</th>
+            <th>具体会什么</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML · CSS</td>
+            <td>熟练</td>
+            <td>能手写语义化页面，使用 Flex 完成常见布局与响应式适配</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>掌握</td>
+            <td>熟悉 DOM 操作与事件处理，能独立完成页面交互效果</td>
+          </tr>
+          <tr>
+            <td>Git</td>
+            <td>掌握</td>
+            <td>使用 Gitee 托管代码，掌握提交、分支与版本回退</td>
+          </tr>
+          <tr>
+            <td>Linux</td>
+            <td>了解</td>
+            <td>能通过 SSH 登录云服务器，完成环境配置与网站部署</td>
+          </tr>
+          <tr>
+            <td>MySQL</td>
+            <td>了解</td>
+            <td>掌握基础增删改查语句，能设计简单的数据表</td>
+          </tr>
+          <tr>
+            <td>Python</td>
+            <td>了解</td>
+            <td>掌握基础语法，能编写脚本完成简单的文件处理</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 项目经历 -->
+    <section id="project">
+      <h2>项目经历</h2>
+      <h3 class="project-title">个人简历网站</h3>
+      <ul class="project-list">
+        <li>使用原生 HTML、CSS、JavaScript 从零搭建，未使用任何前端框架</li>
+        <li>通过 Git 管理代码版本，仓库托管在 Gitee 上</li>
+        <li>在 Linux 云服务器上独立完成部署上线，跑通了从本地开发到线上访问的完整流程</li>
+      </ul>
+    </section>
+
+    <!-- 页脚：版权信息 -->
+    <footer>
+      <p>© <span id="year">2026</span> 袁银 · 本页面仅用于个人学习与展示</p>
+    </footer>
+
+  </main>
+
+  <script>
+    // 用当前年份填充页脚版权信息，避免跨年时手动修改
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
